@@ -46,3 +46,8 @@ bin
 /sormas-e2e-tests/logs
 
 .DS_Store
+*.env
+*.properties
+docker-compose.override.yml
+**/sormas.properties
+**/*.log
